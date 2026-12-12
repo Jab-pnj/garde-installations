@@ -1,0 +1,14 @@
+{
+  "name": "garde-installations",
+  "owner": {
+    "name": "jab pnj"
+  },
+  "plugins": [
+    {
+      "name": "garde-installations",
+      "description": "Audit ligne par ligne et accord obligatoire avant toute installation de code tiers, plus contrôles de sécurité des projets.",
+      "source": "./",
+      "category": "security"
+    }
+  ]
+}

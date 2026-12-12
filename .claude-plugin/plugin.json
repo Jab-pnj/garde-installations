@@ -1,0 +1,10 @@
+{
+  "name": "garde-installations",
+  "version": "1.0.0",
+  "description": "Contrôle chaque installation de code tiers (skill, plugin, MCP, paquet, script) par un audit ligne par ligne et un rapport avant accord, et vérifie la sécurité des projets aux étapes clés.",
+  "author": {
+    "name": "jab pnj"
+  },
+  "license": "MIT",
+  "keywords": ["securite", "audit", "skills", "mcp", "hooks", "supply-chain", "francais"]
+}
